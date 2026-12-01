@@ -4,7 +4,7 @@
 NoobieDoge
 
 ### Scripting:
-NoobieDoge
+NoobieDoge, noodlator1
 
 ### Supported Games & Functions
 
