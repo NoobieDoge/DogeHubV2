@@ -5,7 +5,7 @@
 ██░▄██░██▄░▄██░██▄▀██░██▀░░██▀██░██░░██░██░░██░░░██▄██░░░▄██▀░
 ████▀░░░▀███▀░░░▀███▀░████░██░██░▀████▀░█████▀░░░░███░░░██████
 
-DogeHub v2.1.6.31
+DogeHub v2.1.6.3s
 
 UI:
 NoobieDoge
@@ -31,8 +31,9 @@ NoobieDoge, noodlator1
 
 [ What's new? ]
 
-  [+] Fixed basically everything in Mini War script
-  [+] Now supports mobile
+  [+] Bug fixes
+  [+] Added auto give rc script
+  [+] Added custom cursor (thanks to noodlator1)
 
 ]]--
 
